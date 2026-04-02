@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MechAssist — Bike & Car Repair Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER / NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="MechAssist home">
+        <img src="MechAssist Logo.png" alt="MechAssist" class="logo-img" />
+        <span class="logo-name">MechAssist</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#cng" class="nav-link">CNG</a></li>
+          <li><a href="#ev" class="nav-link">EV</a></li>
+          <li><a href="#360" class="nav-link">360° Care</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <a
+        href="https://book.example.com/service"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary btn-sm"
+      >Book Service</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="badge">Trusted Since 2015</span>
+          <h1 class="hero-title">Bike &amp; Car<br />Repair Service</h1>
+          <p class="hero-subtitle">
+            Anytime &amp; Anywhere in India.<br />
+            Experts in AI ICE, EV &amp; CNG Repairs.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://book.example.com/service"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >Book Service</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-number">10L+</span>
+              <span class="trust-label">Vehicles Served</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-number">500+</span>
+              <span class="trust-label">Cities Covered</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-number">4.8★</span>
+              <span class="trust-label">Customer Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img
+              src="Mechanic at work on engine.png"
+              alt="Mechanic at work on a car engine"
+              class="hero-img"
+              loading="eager"
+            />
+            <div class="hero-badge-float">
+              <span>AI-Powered<br />Diagnostics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         POPULAR SERVICES
+    ═══════════════════════════════════════════ -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Popular Services</h2>
+          <p class="section-sub">Fast, reliable help wherever you are</p>
+        </div>
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🛞</div>
+            <h3 class="service-name">Flat Tyre</h3>
+            <p class="service-desc">On-spot tyre change and puncture repair at your location.</p>
+            <a href="#" class="btn btn-primary btn-sm">Know More</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🔋</div>
+            <h3 class="service-name">Battery Jumpstart</h3>
+            <p class="service-desc">Instant jumpstart service for dead batteries, 24/7.</p>
+            <a href="#" class="btn btn-primary btn-sm">Know More</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🚗</div>
+            <h3 class="service-name">Towing</h3>
+            <p class="service-desc">Safe vehicle towing to the nearest authorised service centre.</p>
+            <a href="#" class="btn btn-primary btn-sm">Know More</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">⚡</div>
+            <h3 class="service-name">Battery Comfort</h3>
+            <p class="service-desc">Full battery health check and replacement at your doorstep.</p>
+            <a href="#" class="btn btn-primary btn-sm">Know More</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🔧</div>
+            <h3 class="service-name">Doorstep Repair</h3>
+            <p class="service-desc">Certified mechanics come to you for routine fixes and servicing.</p>
+            <a href="#" class="btn btn-primary btn-sm">Know More</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🛡️</div>
+            <h3 class="service-name">Insurance Claims</h3>
+            <p class="service-desc">End-to-end assistance for vehicle insurance claim processing.</p>
+            <a href="#" class="btn btn-primary btn-sm">Know More</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         HELP-LINE SMART QR
+    ═══════════════════════════════════════════ -->
+    <section class="section helpline-section" id="helpline">
+      <div class="container helpline-inner">
+        <div class="helpline-content">
+          <span class="badge badge-dark">Safety &amp; Communication</span>
+          <h2 class="section-title">HELP-LINE Smart QR</h2>
+          <p class="body-text">
+            Access our emergency digital voice assistance for emergencies,
+            driving instantly for emergencies, driving assistance, or reporting
+            an accident — without revealing your mobile number.
+          </p>
+          <a href="#" class="btn btn-primary">View More</a>
+        </div>
+        <div class="helpline-visual">
+          <img
+            src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=480&q=80"
+            alt="Person scanning a QR code with their smartphone"
+            class="helpline-img"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CNG FIRST
+    ═══════════════════════════════════════════ -->
+    <section class="section cng-section" id="cng">
+      <div class="container cng-inner">
+        <div class="cng-visual">
+          <img
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=480&q=80"
+            alt="CNG vehicle being serviced at a green fuel station"
+            class="cng-img"
+            loading="lazy"
+          />
+        </div>
+        <div class="cng-content">
+          <span class="badge badge-green">CNG First</span>
+          <h2 class="section-title">Driving A Greener Future</h2>
+          <p class="body-text">
+            With CNG-Retrofitted vehicles BRO across 19 districts in 6 states, MechAssist is
+            accelerating the green revolution in India converting Petrol/Diesel vehicles to CNG.
+            Our technicians are highly skilled with hands-on training and certifications from
+            trusted brands, delivering safe and seamless CNG conversions every time.
+          </p>
+          <div class="cng-stats">
+            <div class="stat-item">
+              <span class="stat-number">19</span>
+              <span class="stat-label">Districts</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">6</span>
+              <span class="stat-label">States</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">5000+</span>
+              <span class="stat-label">Conversions</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary">Know More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         360° SERVICE
+    ═══════════════════════════════════════════ -->
+    <section class="section service360-section" id="360">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge">Complete Care</span>
+          <h2 class="section-title">360° SERVICE</h2>
+          <p class="section-sub">The One-Stop Destination for Complete Vehicle Care</p>
+        </div>
+        <div class="service360-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🛣️</div>
+            <h3 class="feature-name">Roadside Assistance</h3>
+            <p class="feature-desc">
+              24/7 on-call rescue service across 19,000+ pin-codes nationwide.
+              Help arrives wherever you are stranded.
+            </p>
+            <a href="#" class="btn btn-outline btn-sm">Know More</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🏠</div>
+            <h3 class="feature-name">Doorstep Services</h3>
+            <p class="feature-desc">
+              Get your vehicle serviced or repaired at your doorstep or office.
+              Certified mechanics come to you.
+            </p>
+            <a href="#" class="btn btn-outline btn-sm">Know More</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🌿</div>
+            <h3 class="feature-name">CNGFirst</h3>
+            <p class="feature-desc">
+              India's largest OEM-approved CNG conversion and maintenance network
+              for a cleaner commute.
+            </p>
+            <a href="#" class="btn btn-outline btn-sm">Know More</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">📋</div>
+            <h3 class="feature-name">Insurance Claims</h3>
+            <p class="feature-desc">
+              End-to-end support for insurance claims, surveying, and quick
+              settlement with zero paperwork hassle.
+            </p>
+            <a href="#" class="btn btn-outline btn-sm">Know More</a>
+          </article>
+
+        </div>
+        <div class="service360-cta">
+          <a
+            href="https://book.example.com/service"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >Book Service Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         EV INNOVATION
+    ═══════════════════════════════════════════ -->
+    <section class="section ev-section" id="ev">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <span class="badge badge-yellow">EV Innovation</span>
+          <h2 class="section-title section-title--light">
+            Electrifying The Future<br />Of Mobility
+          </h2>
+          <p class="section-sub section-sub--light">
+            Discover our cutting-edge EV solutions with 1,00,000+ electric vehicles
+            already supported and counting.
+          </p>
+        </div>
+        <div class="ev-stats">
+          <div class="ev-stat">
+            <span class="ev-stat-number" data-target="100000">0</span>
+            <span class="ev-stat-label">On-ground EVs</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-stat-number" data-target="350">0</span>
+            <span class="ev-stat-label">EV Specialists</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-stat-number" data-target="98">0</span>
+            <span class="ev-stat-label">% Satisfaction</span>
+          </div>
+        </div>
+        <div class="ev-cta">
+          <a href="#" class="btn btn-primary">Explore EV Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         AWARDS & RECOGNITION
+    ═══════════════════════════════════════════ -->
+    <section class="section awards-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Awards &amp; Recognition</h2>
+          <p class="section-sub">Recognised by industry leaders across India</p>
+        </div>
+        <div class="awards-track-wrap" aria-label="Awards carousel">
+          <div class="awards-track" id="awards-track">
+            <div class="award-item">
+              <div class="award-logo" aria-label="Startup India Award 2023">🏆</div>
+              <span class="award-name">Startup India<br />Award 2023</span>
+            </div>
+            <div class="award-item">
+              <div class="award-logo" aria-label="FADA Excellence Award">🥇</div>
+              <span class="award-name">FADA Excellence<br />Award</span>
+            </div>
+            <div class="award-item">
+              <div class="award-logo" aria-label="ET Auto Award">⭐</div>
+              <span class="award-name">ET Auto<br />Award</span>
+            </div>
+            <div class="award-item">
+              <div class="award-logo" aria-label="CII Green Award">🌿</div>
+              <span class="award-name">CII Green<br />Mobility Award</span>
+            </div>
+            <div class="award-item">
+              <div class="award-logo" aria-label="NASSCOM Innovation Award">💡</div>
+              <span class="award-name">NASSCOM<br />Innovation Award</span>
+            </div>
+            <div class="award-item">
+              <div class="award-logo" aria-label="Best Roadside Assistance Brand">🎖️</div>
+              <span class="award-name">Best RSA<br />Brand India</span>
+            </div>
+            <!-- Duplicated for seamless loop -->
+            <div class="award-item" aria-hidden="true">
+              <div class="award-logo">🏆</div>
+              <span class="award-name">Startup India<br />Award 2023</span>
+            </div>
+            <div class="award-item" aria-hidden="true">
+              <div class="award-logo">🥇</div>
+              <span class="award-name">FADA Excellence<br />Award</span>
+            </div>
+            <div class="award-item" aria-hidden="true">
+              <div class="award-logo">⭐</div>
+              <span class="award-name">ET Auto<br />Award</span>
+            </div>
+            <div class="award-item" aria-hidden="true">
+              <div class="award-logo">🌿</div>
+              <span class="award-name">CII Green<br />Mobility Award</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         DRIVING IMPACT ACROSS INDIA
+    ═══════════════════════════════════════════ -->
+    <section class="section impact-section" id="impact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Driving Impact Across India</h2>
+        </div>
+        <div class="impact-grid">
+
+          <div class="impact-card">
+            <div class="impact-icon" aria-hidden="true">🚗</div>
+            <span class="impact-number" data-target="1000000">0</span>
+            <span class="impact-label">Vehicles Served</span>
+          </div>
+
+          <div class="impact-card">
+            <div class="impact-icon" aria-hidden="true">📍</div>
+            <span class="impact-number" data-target="28">0</span>
+            <span class="impact-label">Provinces Covered</span>
+          </div>
+
+          <div class="impact-card">
+            <div class="impact-icon" aria-hidden="true">🔧</div>
+            <span class="impact-number" data-target="15000">0</span>
+            <span class="impact-label">Service Providers</span>
+          </div>
+
+          <div class="impact-card">
+            <div class="impact-icon" aria-hidden="true">👷</div>
+            <span class="impact-number" data-target="50000">0</span>
+            <span class="impact-label">Skilled Road Heroes</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo logo--white" aria-label="MechAssist home">
+          <img src="MechAssist Logo.png" alt="MechAssist" class="logo-img" />
+        <span class="logo-name">MechAssist</span>
+        </a>
+        <p class="footer-tagline">
+          India's most trusted vehicle care platform — on the road with you, always.
+        </p>
+        <a
+          href="https://book.example.com/service"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >Book Service</a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Roadside Assistance</a></li>
+            <li><a href="#">Doorstep Repair</a></li>
+            <li><a href="#">CNG Conversion</a></li>
+            <li><a href="#">EV Support</a></li>
+            <li><a href="#">Insurance Claims</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Support</h4>
+          <ul class="footer-links">
+            <li><a href="#">Help Centre</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container footer-partners">
+      <p class="partners-label">Trusted by leading OEMs &amp; Insurers</p>
+      <div class="partners-row">
+        <span class="partner-badge">Maruti Suzuki</span>
+        <span class="partner-badge">Hyundai</span>
+        <span class="partner-badge">Tata Motors</span>
+        <span class="partner-badge">Honda</span>
+        <span class="partner-badge">HDFC Ergo</span>
+        <span class="partner-badge">Bajaj Allianz</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">© 2024 MechAssist. All rights reserved.</p>
+        <div class="happy-vendor">
+          <span class="happy-vendor-badge">😊 Happy Vendor</span>
+          <span>Join our network</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
