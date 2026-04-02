@@ -1,0 +1,23 @@
+# Claude Code internal files
+.claude/
+
+# Reference / working assets not part of the site
+reference.png
+Book a mechanic logo design.png
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs
+*.log
+/tmp/
+
+# Local environment
+.env
+.env.local
